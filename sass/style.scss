@@ -1,0 +1,2315 @@
+@import "reset";
+@import "menu";
+@import "wow";
+@import "settings";
+@import "owlslider";
+
+header{
+    width: 100%; display: inline-block; padding-top: 18px; padding-bottom: 20px; z-index: 99; background-color: rgba(255, 255, 255, 1);
+    .lftMn{
+        float: right; padding-top: 21px;
+        .scli{
+            float: right; margin-left: 56px;
+            ul{
+                li{
+                    float: left; margin-left: 4px;
+                    a{
+                        display: inline-block; width:26px; height:26px;transition: all 0.4s;
+                     }
+                }
+                .facebook a{ background: url(../images/facebook_icon_blue.png) no-repeat center;
+                    &:hover{
+                        background: url(../images/facebook_icon_grey.png) no-repeat center; transition: all 0.4s;
+                    }
+                }
+                .twitter a{ background: url(../images/twitter_icon_blue.png) no-repeat center;
+                    &:hover{background: url(../images/twitter_icon_grey.png) no-repeat center; transition: all 0.4s;}
+                }
+                .linkedin a{ background: url(../images/linkedin_icon_blue.png) no-repeat center;
+                    &:hover{background: url(../images/linkedin_icon_grey.png) no-repeat center; transition: all 0.4s;}
+                }
+            }
+        }
+        .menuD{
+            float: left;
+        }
+    }
+    .menuD li.hdCl{
+        display: none;
+    }
+    .logo{
+        float: left; text-align: center;
+    }
+    .rgtMn{
+        width: 41%; float: left; padding-top: 16px;
+        .mnScd{ width: 53%; float: left; padding-top: 1px;
+            ul{
+                display: inline-block; float: right; padding-right: 40px;
+            }
+            ul li{float: left;
+                a{font-size: 16px; color: $gray; line-height: 18px; padding:1px 8px; margin: 7px 10px; font-family: $hvt-fnt; text-decoration: none; text-transform: uppercase; display: inline-block; border-radius: 4px; position: relative;
+                    &:hover{
+                        color: $blue;
+                    }
+                }
+                &.active a::after{
+                    position: absolute; content: ''; left: 0px; margin: 0px auto; z-index: 1; background-color: transparent;width: 20px;
+                    height: 15px; top: -4px; border-left: 2px solid $blue; border-top: 2px solid $blue;
+                }
+                &.active a::before{
+                    position: absolute; content: ''; right: 0px; margin: 0px auto; z-index: 1; background-color: transparent;width: 20px;
+                    height: 15px; bottom: -3px; border-right: 2px solid $blue; border-bottom: 2px solid $blue;
+                }
+            }
+        }
+        .srcSc{
+            width: 47%; float: left; position: relative;
+            input[type="text"]{
+                height: 32px; width: 100%; border: none; border-radius: 50px; border: 1px solid $blue; background-color: transparent;
+            }
+            button{
+                border: none; background: transparent; position: absolute; right:6px; top: 6px;
+            }
+            ::-webkit-input-placeholder { font-size:13px; color: #1061a1;}
+            :-moz-placeholder { font-size:13px; color: #1061a1;}
+            ::-moz-placeholder { font-size:13px; color: #1061a1;}
+            :-ms-input-placeholder { font-size:13px; color: #1061a1;}
+        }
+    }
+}
+
+.banner{
+    .bnrCnt{
+        width: 100%; min-height: 774px;
+        .bnrTt{
+            display: block; position: relative; min-height: 294px;
+            .htl{
+                font-size: 50px; line-height: 60px; color: $blue; font-weight: 700;text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.4); 
+            }
+            .sd{
+                font-size:36px; color: $blue;line-height: 48px; text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.4); 
+            }
+            .bnrSb{ font-size: 35px; color: $white; position: absolute; right: 0px; margin-top: 11px; line-height: 35px;}
+        }
+        .rdBn{
+            display: inline-block; margin-top: 46px;
+            img{
+                display: inherit; margin: 0px auto;
+            }
+        }
+    }
+    .owl-nav{
+        display: none;
+    }
+    .owl-dots{
+        display: block; position: absolute; left: 0px; right: 0px; bottom: 32px;
+    }
+    .owl-dots button.owl-dot{
+        margin: 0 28px; background: transparent; border: 1px solid $white;
+    }
+    .owl-dots button.owl-dot.active{
+        background: $white;
+    }
+}
+div#pagination-container p{
+    cursor: pointer; transition: all 0.4s; border-radius: 60px;
+    &.paginacaoValor.customPagination.activePagination{
+        background-color: $blue !important; color: $white; transition: all 0.4s;
+    }
+    &.customPagination{
+        background-color:#f7f7f7 !important; transition: all 0.4s;
+    }
+    &:hover{
+        background-color: #ccc; transition: all 0.4s;
+    }
+}
+p.paginacaoValor.customPagination{
+    display: none !important;
+}
+p#beforePagination{
+    padding:10px 30px 10px 48px; background-image: url(../images/arw_left.png); background-repeat: no-repeat; background-position: 15px 15px;background-size: 20px; margin-right: 10px;
+}
+.paginacaoCursor{
+    background-color: $blue;
+}
+p#afterPagination{
+    padding:10px 48px 10px 30px; background-image: url(../images/arw_right.png); background-repeat: no-repeat; background-position: 72px 15px;background-size: 20px;
+}
+.about{
+    padding-top: 158px; padding-bottom: 122px; background: $white;
+    .lft{
+        width: 50%; float: left; position: relative;
+        &::before{
+            position: absolute; content: ''; width: 1px; height: 116px;background-color: $blue; right: 0px; bottom: -116px;
+        }
+        &::after{
+            position: absolute; content: ''; width: 38px; height: 1px; background-color: $blue; right: -38px; bottom: 0px;
+        }
+    }
+    .rgt{
+        width: 50%; float: left; padding-left: 50px; padding-top: 6px; padding-right: 112px;
+        h1{
+            font-size: 65px; line-height: 68px; margin-bottom: 10px; color: $gray; position: relative; display: inline-block;
+            &::after{position: absolute; content: ''; right: -282px; bottom: 13px; width: 272px; height:2px; background-color: $blue;}
+        }
+        .abtSbt{
+            font-size: 30px; line-height: 32px; color: $blue; margin-top: 21px; padding-right: 26px;
+        }
+        .abtCnt{
+            padding-top: 38px; padding-right:10px;
+            p{
+                font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray;
+            }
+            a{
+                display: inline-block; color: $white; padding: 5px 81px 5px 28px; text-decoration: none; border-radius: 50px; background: url(../images/arrow_icon.png) no-repeat; background-position: 77% 50%; background-color: $blue; margin-top: 33px;
+                &:hover{
+                    background-color: $gray;
+                }
+            }
+        }
+    }
+}
+.services{
+    padding-top: 92px; background: url(../images/services_bg.jpg) no-repeat center; padding-bottom: 236px; background-color: $white;
+    .ttSc{
+        width: 62%; float: left;
+        h2{font-size: 65px; line-height: 68px; margin-bottom: 10px; color: $gray; position: relative; text-transform: inherit; padding-left: 312px;
+            &::after{
+                position: absolute; content: ''; left: 0px; bottom: 13px; width: 281px; height:2px; background-color: $blue;
+            }
+        }
+        p{
+            font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; padding-top: 13px;
+        }
+    }
+    .bvSrv{
+        width: 100%; display: inline-block; padding-top: 20px;
+        ul{
+            li{
+                float: left; width: 25%; padding: 42px 0px; border-right: 1px solid #8a9095;
+                a{display: block; text-decoration: none; text-align: center; padding: 207px 0px 86px 0px; background-color: rgba(12, 139, 200, 0.8) !important;
+                    span{font-size: 34px; line-height: 44px; font-family: $hvt-fnt; font-weight: 700; color: $white;transition: all 0.4s;}
+                    &:hover{
+                        background-color: rgba(255, 255, 255, 0.7) !important;transition: all 0.4s;
+                        span{color: $blue;transition: all 0.4s;}
+                    }
+                }
+                &:last-child{
+                    border-right: none;
+                }
+            }
+        }
+        .sr01 a{
+            background: url(../images/service_icon_01-wt.png) no-repeat ; background-position:center 81px;
+            &:hover{
+                background: url(../images/service_icon_01.png) no-repeat ;background-position:center 81px;transition: all 0.4s;
+            }
+        }
+        .sr02 a{
+            background: url(../images/service_icon_02-wt.png) no-repeat ; background-position:center 81px;
+            &:hover{
+                background: url(../images/service_icon_02.png) no-repeat ;background-position:center 81px;transition: all 0.4s;
+            }
+        }
+        .sr03 a{
+            background: url(../images/service_icon_03-wt.png) no-repeat ; background-position:center 81px;
+            &:hover{
+                background: url(../images/service_icon_03.png) no-repeat ;background-position:center 81px;transition: all 0.4s;
+            }
+        }
+        .sr04 a{
+            background: url(../images/service_icon_04-wt.png) no-repeat ; background-position:center 81px;
+            &:hover{
+                background: url(../images/service_icon_04.png) no-repeat ;background-position:center 81px;transition: all 0.4s;
+            }
+        }
+    }
+}
+.projects{
+    position: relative; background: $white;
+    .wid{
+        position: relative;
+    }
+    .ttPdt{
+        position: absolute;right: 177px; top: -107px;
+        h2{font-size: 65px; line-height: 68px; margin-bottom: 10px; color: $gray; position: relative; text-transform: inherit; padding-left: 312px;
+            &::after{
+                position: absolute; content: ''; left: 0px; bottom: 13px; width: 281px; height:2px; background-color: $blue;
+            }
+        }
+    }
+    .prjFl{
+        width: 100%; background-color: #e9e9e9;
+        .lft{
+            width: 61.5%; float: left;
+        }
+        .rgt{
+            width: 38.5%; float: left; padding: 145px 74px 72px 96px;
+            span{
+                font-size: 30px; line-height: 32px; font-family: $hvt-fnt; font-weight: 700; color: $gray;
+            }
+            p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; padding-top: 17px;}
+        }
+    }
+    .owl-nav button{
+        top: 90%; height: 49px; width: 49px; border: none;
+    }
+    .owl-nav .owl-prev{
+        background: url(../images/left_btn.png);
+    }
+    .owl-nav .owl-next{
+        background: url(../images/right_btn.png);
+    }
+    .owl-nav button.owl-prev {
+        left: 16px;
+    }
+    .owl-nav button.owl-next {
+        right: 16px;
+    }
+}
+.products{
+    padding-top: 145px; background: $white; padding-bottom: 143px;
+    .ttpdt{
+        h3{font-size: 65px; line-height: 68px; margin-bottom: 10px; color: $gray; position: relative; text-transform: inherit; padding-left: 312px;
+            &::after{
+                position: absolute; content: ''; left: 0px; bottom: 13px; width: 281px; height:2px; background-color: $blue;
+            }
+        }
+    }
+    .pdtIm{
+        text-align: center;
+        .txt{
+            font-size: 17px; line-height: 22px; font-family: $bk-ant; margin-top: 48px; min-height: 46px;
+        }
+    }
+    #pdt-carousel{
+        padding-top: 68px;
+    }
+    .owl-carousel .owl-item img{
+        margin: 0px auto;
+    }
+    .owl-nav button{
+    height: 49px; width: 49px; border: none;
+    }
+    .owl-nav .owl-prev{
+        background: url(../images/left_btn_bl.png);
+    }
+    .owl-nav .owl-next{
+        background: url(../images/right_btn_bl.png);
+    }
+    .owl-nav button.owl-prev {
+        left: 16px;
+    }
+    .owl-nav button.owl-next {
+        right: 16px;
+    }
+}
+.hire{
+    padding-top:75px; background: url(../images/hire_bg.png) no-repeat top left; padding-bottom: 62px; background-color: #f3f8fb; background-size: cover;
+    .cntSc{
+        width: 59%; float: right;
+        h3{
+            font-size: 65px; line-height: 68px; margin-bottom: 10px; color: $gray; text-transform: inherit;
+        }
+        p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; padding-top: 2px;}
+        .ttBx{width: 62%; float: left;}
+        .btn{width: 38%; float: left; padding-right: 30px; padding-top: 18px;
+            a{display: inline-block; padding:17px 86px 18px 36px; font-size: 24px; color: $white; text-decoration: none; background: url(../images/arrow_right.png) no-repeat; background-position: 90% center; background-color: $blue; border-radius: 50px; float: right; 
+                &:hover{background-color: $gray;}
+            }
+        }
+    }
+}
+/*footer{
+    padding-top: 127px; background: url(../images/footer_bg.jpg) no-repeat; background-size: cover;
+    .ftFst{padding-bottom: 70px;
+        .ftr{
+            float: left;
+            .tt{font-size: 18px; line-height: 29px; color: $blue; font-weight: 700; margin-bottom: 41px;}
+            p{font-size: 14px; line-height: 26px; color: $white; font-family: $bk-ant; margin-bottom: 18px;}
+        }
+        .frst{
+            width: 25%; padding-top: 96px;
+            .dnbtn a{display: inline-block; padding:8px 58px 8px 25px; border-radius: 50px; color: $white; text-decoration: none; background: url(../images/download_icon.png) no-repeat; background-position: 91% center; background-color: $blue;
+                &:hover{
+                    background-color: $gray;
+                }
+            }
+            .logoBtn{
+                margin-top: 98px;
+                a{opacity: 1; display: inline-block; padding: 18px; display: inline-block; background-color: $white; max-width: 270px; border-radius: 3px; }
+            }
+        }
+        .scnd{
+            width: 27%;
+            .ads ul{
+                li{
+                    font-size: 14px; line-height: 26px; color: $blue; font-family: $bk-ant; margin-bottom: 20px;
+                    a{font-size: 14px; line-height: 26px; color: $white; font-family: $bk-ant; text-decoration: none;
+                        &:hover{
+                            color: $blue;
+                        }
+                    } 
+                }
+            }
+            .scld{
+                margin-top: 61px;
+                span{font-size: 18px; line-height: 29px; color: $blue; font-weight: 700; float: left; margin-right: 33px;}
+                ul{
+                    float: left;
+                    li{ float: left; margin-right: 22px;
+                        a{width: 30px; height: 30px; display: inline-block;}
+                    }
+                    .facebook a{ background: url(../images/facebook_icon.png) no-repeat center;
+                        &:hover{
+                            background: url(../images/facebook_icon_blue.png) no-repeat center; transition: all 0.4s;
+                        }
+                    }
+                    .twitter a{ background: url(../images/twitter_icon.png) no-repeat center;
+                        &:hover{background: url(../images/twitter_icon_blue.png) no-repeat center; transition: all 0.4s;}
+                    }
+                    .linkedin a{ background: url(../images/linkedin_icon.png) no-repeat center;
+                        &:hover{background: url(../images/linkedin_icon_blue.png) no-repeat center; transition: all 0.4s;}
+                    }
+                }
+            }
+        }
+        .thrd{
+            width:20%;
+            ul{
+                li{ margin-bottom: 15px;
+                    a{font-size: 14px; line-height: 26px; color: $white; font-family: $bk-ant; text-decoration: none;
+                        &:hover{
+                            color: $blue;
+                        }
+                    }
+                }
+            }
+        }
+        .frth{
+            width: 28%;
+            .map{
+                a{position: relative; display: inline-block; width: 100%; }
+                span{position: absolute; left: 0px; top: 0px; display: inline-block; padding: 4px 20px; font-size: 15px; color: $gray; background-color: #d7d7d7; line-height: 24px;}
+            }
+        }
+    }
+    .ftScd{
+        padding-top: 20px; padding-bottom: 86px; position: relative;
+        .lft{
+            float: left;
+            p{ font-family: $bk-ant; text-decoration: underline; color: $white; font-size: 15px; line-height: 28px;}
+        }
+        .rgt{
+            float: right;
+            span{font-family: $bk-ant; text-decoration: underline; color: $white; font-size: 15px; line-height: 28px;}
+            a{
+                text-decoration: none;display: inline-block; padding-top: 7px; padding-left: 22px;
+                &:hover{
+                    opacity: 0.5;
+                }
+            }
+        }
+        &::before{
+            position: absolute; content: ''; width: 90%; height: 1px; background: #555555; left: 0px; right: 0px; margin: 0px auto; top: 0px;
+        }
+    }
+}*/
+
+footer{
+    width:100%; margin: 0px auto;
+    .ftFst{
+        width: 100%; margin: 0px auto; background-color: $blue;
+        .lft{
+            width: 50%; float: left;
+            a{position: relative; display: inline-block; width: 100%; background: url(../images/map_02.png) no-repeat center; background-size: cover; height: 728px; }
+            span{position: absolute; left: 0px; top: 0px; display: inline-block; padding: 4px 20px; font-size: 15px; color: $gray; background-color: #d7d7d7; line-height: 24px;}
+        }
+        .rgt{
+            width: 50%; float: left; padding-right: 30px;
+            .frFt{
+                width: 100%; padding: 82px 94px; padding-bottom: 0px;
+                .ttl{
+                    font-size: 46px; line-height: 58px; color: $white;font-weight: 700; margin-bottom: 20px; display: inline-block; position: relative; margin-bottom: 46px;
+                    &::after{
+                        position: absolute; content: ''; right: -188px; bottom:15px; width: 180px; height: 2px; background-color: $white;
+                    }
+                }
+                input{
+                    width: 100%; height: 64px; border: 1px solid $white; border-radius: 0px; background-color: transparent;
+                }
+                textarea{
+                    width: 100%; height: 140px;border: 1px solid $white; border-radius: 0px; background-color: transparent;
+                }
+                button{
+                    width: 140px; height: 64px; background-color: $white; color: $blue; font-size: 18px; border: 1px solid $white; font-family: $hvt-fnt;
+                    &:hover{
+                        background-color: transparent; color: $white;
+                    }
+                }
+                ::-webkit-input-placeholder { color: $white;}
+:-moz-placeholder { color: $white;}
+::-moz-placeholder { color: $white;}
+:-ms-input-placeholder { color: $white;}
+                ul{
+                    li{
+                        margin-bottom: 15px;
+                    }
+                }
+            }
+        }
+    }
+    .scndFt{
+        width: 100%; margin: 0px auto; padding: 48px 0px; 
+        .fnv{ margin: 0px auto; text-align: center;
+            ul{ display: inline-block; padding-top: 7px;
+                li{
+                    float: left;font-size: 16px; line-height: 18px; border-left: 1px solid $gray;
+                    a{
+                        color:$gray; text-decoration: none; font-size: 16px; line-height: 18px; padding: 1px 8px; margin: 7px 10px; text-transform: uppercase;
+                        &:hover{
+                            color: $blue;
+                        }
+                    }
+                    &:first-child{
+                        border-left: none;
+                    }
+                }
+            }
+        }
+    }
+    .ftScd{
+        padding-top: 30px; padding-bottom: 36px; position: relative; background-color: $gray;
+        .lft{
+            float: left;
+            p{ font-family: $bk-ant; margin-bottom: 0px; text-decoration: underline; color: $white; font-size: 15px; line-height: 28px;}
+        }
+        .rgt{
+            float: right;
+            span{font-family: $bk-ant; text-decoration: underline; color: $white; font-size: 15px; line-height: 28px;}
+            a{
+                text-decoration: none;display: inline-block; padding-top: 7px; padding-left: 22px;
+                &:hover{
+                    opacity: 0.5;
+                }
+            }
+        }
+        &::before{
+            position: absolute; content: ''; width: 90%; height: 1px; background: #555555; left: 0px; right: 0px; margin: 0px auto; top: 0px;
+        }
+    }
+}
+
+.inr-banner{
+    padding-top: 270px; padding-bottom: 50px;
+    .ttL{
+        h1{font-size: 65px; line-height: 68px; color: $white; font-weight: 700; position: relative; display: inline-block; margin-bottom: 2px;
+            &::after{position: absolute; content: ''; right: -288px; bottom: 13px; width: 272px; height:2px; background-color: $blue;}
+        }
+        .stt{
+            font-size: 17px; line-height: 24px; color: $white;
+            a{font-size: 17px; line-height: 24px; color: $white; text-decoration: none;}
+        }
+    }
+}
+.about_inr{
+    padding-top: 134px; padding-bottom: 22px; background: $white;
+    p{
+        font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray;
+    }
+    .lft{
+        width: 50%; float: left; padding-left: 0px; padding-top: 6px; padding-right: 112px;
+        .prjTtl{
+            font-size: 38px; line-height: 42px; color: $blue; padding-right: 26px;font-weight: 700;
+        }
+        .abtSbt{
+            font-size: 30px; line-height: 32px; color: $blue; padding-right: 26px;
+        }
+        .abtCnt{
+            padding-top: 38px; padding-right:10px;
+            ul{
+                li{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; margin-bottom: 12px; padding-left: 30px; position: relative;
+                    &::after{
+                        position: absolute; content: ''; width: 6px; height: 8px; background-color: $blue; left: 0px; top: 8px;
+                    }
+                }
+            }
+        }
+    }
+    .rgt{
+        width: 50%; float: left; position: relative;
+        .owl-carousel{
+            position: relative;
+            .owl-nav{
+                display: none;
+            }
+            .owl-dots button.owl-dot{
+                background-color: $white;
+            }
+            .owl-dots button.owl-dot.active{
+                background-color: $blue;
+            }
+            .owl-dots{
+                display: block; position: absolute; bottom: 5px; left: 0px; right: 0px;
+            }
+        }
+    }
+    .flAbt{
+        width: 100%; padding-top:30px; display: inline-block;
+    }
+}
+.chrMsg{ padding-bottom: 80px; padding-top: 100px; background: url(../images/cm_bg.jpg) no-repeat center;
+    .msgBx{
+        width: 100%; padding:50px 68px; background-color: rgba(12, 139, 200, 0.8);
+        .lft{
+            width: 22%; float: left; padding-right: 60px;
+        }
+        .rgt{
+            width: 78%; float: left;
+        }
+        .ttSc{
+            h2{
+                font-size: 40px; line-height: 50px; text-transform: inherit; font-family: $hvt-fnt; font-weight: 700; color: $gray; margin-bottom: 30px; position: relative;
+                &::after{
+                    position: absolute; content: '';right: -292px; bottom: 13px; width: 272px; height:2px; background-color: $white;
+                }
+            }
+        }
+        p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $white;}
+        .chRnm{
+            font-size: 20px; line-height: 30px; font-family: $bk-ant; color: $gray;
+            span{
+                display: block; font-size: 16px; line-height: 24px; font-family: $bk-ant; color: $gray;
+            }
+        }
+    }
+}
+.msVsn{ padding-bottom: 160px;
+    .msBx{
+        width: 100%; padding:50px 68px; background-color: $gray;
+    }
+    .tt{
+        h3{
+            font-size: 40px; line-height: 50px; text-transform: inherit; font-family: $hvt-fnt; font-weight: 700; color: $white; margin-bottom: 30px; position: relative;
+            &::after{
+                position: absolute; content: '';right: -292px; bottom: 13px; width: 272px; height:2px; background-color: $blue;
+            }
+        }
+    }
+    p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $white;}
+    span{font-family: $bk-ant; font-size: 22px; line-height: 25px; color: $blue;}
+    .vsnBx{
+        width: 100%; padding:50px 68px; background-color: $gray;margin-top: 50px;
+    }
+    .cprP{
+        display: inline-block; margin-top: 40px;
+        a{
+            font-size: 20px; font-family: $bk-ant; color: $gray; text-decoration: none; background-color: #d9e6ef; display: inline-block; padding-right: 30px;line-height: 72px;
+            span{
+                display: inline-block; padding: 16px; background-color: $blue; margin-right: 20px;
+                img{
+                    width: 40px;
+                }
+            }
+        }
+    }
+}
+.inr-services{
+    padding-top: 92px; padding-bottom: 146px; background-color: $white;
+    .bvSrv{
+        padding-top: 25px;
+    }
+    p{
+        font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray;
+    }
+    a{
+        text-decoration: none; font-size: 16px; line-height: 30px; color: $blue; background: url(../images/arrow_icon-blue.png) no-repeat; padding: 2px 40px 2px 0px; background-position: 90% center;
+        &:hover{
+            color: $gray;
+        }
+    }
+    ul{
+        li{
+            width: 50%; padding-right: 35px; float: left; margin-bottom: 40px;
+        }
+    }
+    .bxSv{
+        width: 100%; height: 292px; background-color: #d9e6ef;
+        .lft{
+            width: 35%; float: left; height: 100%; background-color: $blue; position: relative;
+            .ttBx{
+                text-align: center; position: absolute; bottom: 0px; left: 0px; right: 0px; padding: 0px 10px; padding-bottom: 30px;
+            }
+            img{
+                width: 110px; margin: 0px auto;
+            }
+            span{
+                font-size: 26px; color: $white; line-height: 26px; display: block; font-weight: 700; padding-top: 15px;
+            }
+        }
+        .rgt{
+            width: 65%; float: left; padding: 24px 32px;
+        }
+    }
+}
+.inr-contact{
+    padding-top: 92px; padding-bottom: 146px;
+    .cntBx{
+        width: 40%; float: left; background-color: $blue; padding: 45px 50px; overflow: hidden;padding-bottom: 77px;
+        h2{
+            font-size: 40px; line-height: 50px; text-transform: inherit; font-family: $hvt-fnt; font-weight: 700; color: $white; margin-bottom: 20px; position: relative;
+            &::after{
+                position: absolute; content: '';right: -388px; bottom: 13px; width: 372px; height:2px; background-color: $gray;
+            }
+        }
+        .txt{
+            font-family: $hvt-fnt; font-weight: 700;font-size: 26px; line-height: 36px; color: $gray;
+        }
+        ul{ padding-top: 12px;
+            li{margin-bottom: 20px;
+                span{font-size: 20px; line-height: 28px; color: $white; font-family: $bk-ant; display: inline-block; margin-bottom: 4px;}
+                p{font-size: 18px; line-height: 25px; color: $gray; font-family: $bk-ant; margin-bottom: 0px;
+                    small{font-size: 18px; line-height: 25px; color: $gray; font-family: $bk-ant;}
+                    a{font-size: 18px; line-height: 25px; color: $gray; font-family: $bk-ant; text-decoration: none;
+                        &:hover{
+                            color: $white;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .cntFrm{
+        padding-left: 110px; width: 60%; float: left;
+        ul{
+            li{margin-bottom: 20px;}
+        }
+        input, select{
+            width: 100%; height: 70px; border: 2px solid $blue; border-radius:0px ;color:$gray; font-size:18px; font-family: $bk-ant; padding: 5px 22px;
+        }
+        textarea{
+            width: 100%; height: 120px; border: 2px solid $blue; border-radius:0px ;color:$gray; font-size:18px; font-family: $bk-ant;
+        }
+        button{
+            width: 200px; height: 70px; background: $blue; border: 2px solid $blue; font-size:18px; font-family: $bk-ant; color: $white;
+            &:hover{
+                background: $gray; border-color: $gray;
+            }
+        }
+        ::-webkit-input-placeholder { color:$gray; font-size:18px;font-family: $bk-ant;}
+        :-moz-placeholder { color:$gray; font-size:18px;font-family: $bk-ant;}
+        ::-moz-placeholder { color:$gray; font-size:18px;font-family: $bk-ant;}
+        :-ms-input-placeholder { color:$gray; font-size:18px;font-family: $bk-ant;}
+    }
+    .map{
+        width: 100%; height: 400px; display: inline-block; margin-top: 50px;
+        iframe{width: 100%;}
+    }
+}
+.inr-products{
+    padding-top: 92px; padding-bottom: 146px;
+    p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray;}
+    ul{ padding-top: 30px;
+        li{
+            float: left; width: 25%; margin-bottom: 30px; padding-right: 15px;
+            .pdtIm{
+                width: 100%; text-align: center; border: 2px solid $blue; padding: 28px 24px;
+            }
+            .txt{
+                font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; margin-top: 12px; min-height: 60px;
+            }
+        }
+    }
+}
+.inr-projects{
+    padding-top: 92px; padding-bottom: 126px; background-color: $white;
+    p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; margin-bottom: 20px;}
+    ul{ padding-top: 30px;
+        li{
+            width: 50%; padding-right: 35px; float: left; margin-bottom: 40px;
+            a{text-decoration: none;}
+            .prjIm{
+                overflow: hidden; position: relative;
+                img{
+                    transition: all 0.4s;
+                }
+                &:hover{
+                    img{
+                        transform: scale(1.2);transition: all 0.4s;
+                    }
+                }
+            }
+            .pjtNm{ width: 100%; padding: 12px 20px; background-color: $blue;
+                span{
+                    font-size: 22px; line-height: 30px; font-weight: 700; display: block; padding: 8px 0px; color: $white;
+                }
+            }
+        }
+    }
+    .bvSrv{
+        padding-top: 30px;
+    }
+    .category-filter.pb-5 button{
+        background-color: $blue; color: $white; font-size: 20px; font-family: $bk-ant; padding: 12px 25px; text-decoration: none; display: inline-block; border:none;
+        &.active {
+            background-color: $gray;
+        }
+    }
+}
+.inr-dwn{
+    padding-top: 92px; padding-bottom: 116px; background-color: $white;
+    p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; margin-bottom: 20px;}
+    ul{ padding-top: 30px;
+        li{
+            width: 50%; padding-right: 35px; float: left; margin-bottom: 40px;
+            .bxs{
+                width: 100%; background-color: #d9e6ef;
+                .lft{
+                    width: 12%; height: 70px; background: url(../images/download_lg_icon.png) no-repeat center; float: left; background-color: $blue; background-size: 40px;
+                    a{text-decoration: none; display: inline-block; height: 100%; width: 100%;}
+                }
+                .rgt{
+                    padding: 6px 24px; width: 88%; float: left; height: 70px;
+                    a{text-decoration: none; font-size: 20px; font-family: $bk-ant; display: inline-block; line-height: 57px;
+                        &:hover{
+                            color: $gray;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+.inr-crr{
+    padding-top: 92px; padding-bottom: 116px; background-color: $white;
+    p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; margin-bottom: 20px;}
+    ul{ padding-top: 30px;
+        li{
+            width: 50%; padding-right: 42px; float: left; margin-bottom: 44px;
+            .bxs{
+                width: 100%; background-color: #d9e6ef;
+                .ttB{ padding: 16px 22px; border-bottom: 2px solid $white;}
+                .cnt{ padding: 22px 22px; font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray;}
+                .lft{
+                    width: 78%; float: left; font-size: 24px; font-family: $hvt-fnt; line-height: 36px; font-weight: 700; display: block; color: $blue;
+                }
+                .rgt{
+                    width: 22%; float: left; position: relative;
+                    a{text-decoration: none; font-size: 16px; font-family: $bk-ant; display: inline-block; line-height: 25px; border-radius: 50px; padding: 6px 40px; background-color: #d9e6ef; border: 2px solid $blue; color: $blue; position: relative; z-index: 1; float: right;
+                        &:hover{
+                            background-color: $gray; border-color: $gray; color: $white;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+.serv_inr{
+    padding-top: 134px; padding-bottom: 120px; background: $white;
+    p{
+        font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray;
+    }
+    .lft{
+        width: 50%; float: left; padding-left: 0px; padding-top: 6px; padding-right: 112px;
+        .svrSbt{
+            font-size: 30px; line-height: 32px; color: $blue; padding-right: 26px;
+        }
+        .svrCnt{
+            padding-right:10px;
+        }
+    }
+    .rgt{
+        width: 50%; float: left; position: relative;
+    }
+    .flAbt{
+        width: 100%; padding-top:30px; display: inline-block;
+    }
+    .ctrDvn{
+        width: 100%; margin: 0px auto; display: inline-block; background-color: #e9e9e9; padding: 50px 50px;
+        .cvW{
+            width: 100%; margin: 0px auto; margin-bottom: 38px;
+        }
+        .infS{
+            width: 100%; margin: 0px auto; margin-bottom: 38px;
+            .imSc{
+                float: right;
+            }
+            .cnts{
+                padding-left: 0px; padding-right: 40px;
+            }
+        }
+        .imSc{
+            width: 38%; float: left;
+        }
+        .cnts{
+            width: 62%;float: left; padding-left: 40px;
+            .ttl{
+                font-size: 28px; line-height: 34px; font-family: $hvt-fnt; margin-bottom: 18px;
+            }
+        }
+    }
+}
+.crFrm{
+    padding-top: 92px; padding-bottom: 116px; background-color: $white;
+    p{font-family: $bk-ant; font-size: 17px; line-height: 25px; color: $gray; margin-bottom: 20px;}
+    ul{ padding-top: 30px;
+        li{
+            width: 50%; padding-right: 42px; float: left; margin-bottom: 34px;
+            .flDsc{
+                font-family: $bk-ant; font-size: 15px; line-height: 22px; padding-top: 10px; margin-bottom: 22px;
+            }
+            label{
+                font-size: 18px; line-height: 32px; font-family: $bk-ant; margin-bottom: 10px; display: block;
+            }
+            input, select{
+                width: 100%; height: 68px; border: 2px solid $blue; border-radius: 0px; color: $gray; font-size: 18px; font-family: $bk-ant; padding: 5px 22px;
+            }
+            input[type="file"]{
+                padding:18px 22px ;
+            }
+            textarea{
+                width: 100%; height: 120px; border: 2px solid $blue; border-radius: 0px; color: $gray; font-size: 18px; font-family: $bk-ant; padding: 5px 22px;
+            }
+            button{
+                width: 200px; height: 70px; background: $blue; border: 2px solid $blue; font-size: 18px; font-family: $bk-ant; color: $white;
+                &:hover{
+                    background: $gray; border-color: $gray;
+                }
+            }
+        }
+    }
+}
+section.banner .item{
+    background-size: cover !important;
+}
+
+@media screen and (max-width:1600px){
+    .wid{
+        padding: 0px 15px;
+    }
+    .menu li a{
+        margin: 7px 6px; font-size: 15px;
+    }
+    header .rgtMn .mnScd ul li a{
+        margin: 7px 3px; font-size: 15px;
+    }
+    .projects .prjFl .rgt{
+        padding: 110px 74px 54px 96px;
+    }
+    .hire .cntSc {
+        width: 64%;
+    }
+    .inr-projects ul li .pjtNm{
+        min-height: 168px;
+    }
+    .inr-services .bxSv{
+        height: 314px;
+    }
+    .about .rgt h1, .services .ttSc h2, .projects .ttPdt h2, .products .ttpdt h3, .hire .cntSc h3, .inr-banner .ttL h1{
+        font-size: 56px; line-height: 60px;
+    }
+    .about .rgt{
+        padding-top: 0px; padding-left: 40px; padding-right: 40px;
+    }
+    .about .rgt .abtSbt {
+        font-size: 26px; line-height: 30px; margin-top: 12px; padding-right: 24px;
+    }
+    .about .rgt .abtCnt {
+        padding-top: 20px; padding-right: 0px;
+    }
+    .about .rgt .abtCnt a{
+        margin-top: 10px;
+    }
+    .about_inr .lft .abtSbt {
+        font-size: 26px; line-height: 30px;
+    }
+    .about_inr .lft{
+        padding-right: 60px;
+    }
+    header .lftMn .scli{
+        margin-left: 28px;
+    }
+}
+@media screen and (max-width:1400px){
+    header{
+        padding-top: 16px;
+    }
+    .menu li a {
+        margin: 7px 2px; padding: 1px 7px;
+    }
+    header .rgtMn .mnScd ul{
+        padding-right: 22px;
+    }
+    header .lftMn .scli {
+        margin-left: 8px;
+    }
+    header .logo a{
+        max-width: 190px; display: inline-block;
+    }
+    header .lftMn{
+        padding-top: 18px;
+    }
+    header .lftMn .scli ul li{
+        margin-left: 2px;
+    }
+    header .rgtMn .mnScd ul li a {
+        margin: 7px 1px; font-size: 14px;
+    }
+    header .rgtMn{
+        width: 42%; padding-top: 7px;
+    }
+    .banner .bnrCnt .rdBn{
+        margin-top: 26px;
+    }
+    .banner .bnrCnt{
+        min-height: 524px;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 96px; line-height: 108px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 32px;
+    }
+    .about .rgt h1, .services .ttSc h2, .projects .ttPdt h2, .products .ttpdt h3, .hire .cntSc h3, .inr-banner .ttL h1 {
+        font-size: 48px; line-height: 52px;
+    }
+    .about .rgt .abtSbt {
+        font-size: 22px; line-height: 26px; margin-top: 6px;
+    }
+    .services .ttSc {
+        width: 85%;
+    }
+    .services .bvSrv ul li a span {
+    font-size: 26px; line-height: 40px;
+    }
+    .services .bvSrv ul li a{
+        background-size: 106px !important;
+    }
+    .services .bvSrv ul li a{
+        padding: 184px 0px 52px 0px;
+    }
+    .services .bvSrv ul li{
+        padding: 26px 0px;
+    }
+    .projects .prjFl .rgt {
+        padding: 60px 52px 14px 64px;
+    }
+    .projects .prjFl .rgt span {
+        font-size: 28px; line-height: 30px;
+    }
+    .services .ttSc h2::after{
+        width: 210px;
+    }
+    .services .ttSc h2{
+        padding-left: 232px;
+    }
+    .about .rgt h1::after{
+        right: -220px; width: 210px;
+    }
+    .projects .ttPdt{
+        right: 80px;
+    }
+    .projects .ttPdt h2::after{
+        width: 210px;
+    }
+    .projects .ttPdt h2{
+        padding-left: 226px;
+    }
+    .products .ttpdt h3::after{
+        width: 210px;
+    }
+    .products .ttpdt h3{
+        padding-left: 224px;
+    }
+    .hire .cntSc .btn a{
+        padding: 12px 65px 12px 36px; font-size: 18px;
+    }
+    footer .ftFst .frst .logoBtn a{
+        padding-right: 36px;
+    }
+    footer .ftFst .frst {
+        width: 22%;
+    }
+    footer .ftFst .scnd {
+        width: 30%;
+    }
+    .inr-services .bxSv {
+        height: 340px;
+    }
+    .inr-services .bxSv .lft span{
+        font-size: 22px; line-height: 32px;
+    }
+    .inr-services .bxSv .lft img {
+        width: 100px;
+    }
+    .inr-dwn ul li .bxs .lft{
+        background-size: 30px;
+    }
+    .inr-dwn ul li .bxs .rgt a{
+        font-size: 18px;
+    }
+    .inr-crr ul li{
+        padding-right: 35px; margin-bottom: 38px;
+    }
+    .inr-crr ul li .bxs .lft{
+        font-size: 20px;
+    }
+    .inr-crr ul li .bxs .rgt a{
+        font-size: 15px; line-height: 22px; padding: 5px 29px;
+    }
+    .inr-contact .cntBx {
+        width: 45%; padding: 34px 42px;
+    }
+    .inr-contact .cntFrm{
+        padding-left: 80px; width: 55%;
+    }
+    .inr-contact .cntBx h2 {
+        font-size: 36px; line-height: 44px;
+    }
+    .inr-contact .cntBx .txt{
+        font-size: 24px; line-height: 30px;
+    }
+    .inr-banner{
+        background-size: cover !important;
+    } 
+    .about_inr .lft .abtSbt {
+        font-size: 22px; line-height: 28px;
+    }
+    footer .ftFst .frst .dnbtn a{
+        padding: 8px 42px 8px 13px; background-position: 94% center; font-size: 14px;
+    }
+    .chrMsg .msgBx .lft{
+        padding-right: 42px;
+    }
+    .banner .bnrCnt .bnrTt .htl {
+        font-size: 46px;
+        line-height: 56px;
+    }
+    .banner .bnrCnt .bnrTt .sd{
+        font-size: 32px;
+        line-height: 40px;
+    }
+    footer .ftFst .rgt .frFt input{
+        height: 58px;
+    }
+    footer .ftFst .rgt .frFt textarea{
+        height: 120px;
+    }
+}
+@media screen and (max-width:1200px){
+    header .rgtMn .mnScd{
+        display: none;
+    }
+    header .lftMn .menuD{
+        padding-top: 4px;
+    }
+    header .rgtMn .srcSc{
+        float: right;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 100px;
+        line-height: 100px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 32px;
+    }
+    .banner .bnrCnt{
+        min-height: 404px;
+    }
+    .banner .owl-dots{
+        bottom: 20px;
+    }
+    header {
+        padding-top: 18px;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 82px; line-height: 86px;
+    }
+    .projects .prjFl .rgt {
+        padding: 50px 40px 14px 46px;
+    }
+    footer .ftScd {
+        padding-bottom: 48px;
+    }
+    .inr-banner {
+        padding-top: 192px;
+    }
+    .about_inr .lft{
+        padding-right: 38px;
+    }
+    .inr-services .bxSv .rgt{
+        padding: 20px 26px;
+    }
+    .inr-services .bxSv {
+        height: 360px;
+    }
+    .inr-projects{
+        padding-bottom: 92px;
+    }
+    header .menuD li.hdCl {
+        display: block;
+    }
+    .inr-products ul li {
+        width: 33.33%;
+    }
+    .inr-crr ul li .bxs .lft {
+        width: 72%; line-height: 25px;
+    }
+    .inr-crr ul li .bxs .rgt {
+        width: 28%;
+    }
+    .inr-contact .cntFrm {
+        padding-left: 50px;
+    }
+    .inr-contact .cntFrm input, .inr-contact .cntFrm select{
+        height: 66px;
+    }
+    .inr-contact .cntFrm ul li {
+        margin-bottom: 15px;
+    }
+    .inr-contact {
+        padding-bottom: 100px;
+    }
+    .chrMsg .msgBx .ttSc h2 {
+        font-size: 32px; line-height: 40px;
+    }
+    .msVsn .vsnBx {
+        padding: 42px 56px;
+    }
+    .msVsn .msBx{
+        padding: 42px 56px;
+    }
+    .chrMsg .msgBx{
+        padding: 42px 56px;
+    }
+    .about_inr {
+        padding-top: 96px; padding-bottom: 16px;
+    }  
+    .chrMsg {
+        padding-bottom: 44px; padding-top: 66px;
+    }  
+    .msVsn .tt h3 {
+        font-size: 32px; line-height: 42px;
+    }
+    .msVsn .vsnBx{
+        margin-top: 30px;
+    }
+    .msVsn {
+        padding-bottom: 98px;
+    }
+    .inr-services{
+        padding-bottom: 84px;
+    }
+    .serv_inr {
+        padding-top: 96px; padding-bottom: 74px;
+    }  
+    .serv_inr .lft{
+        padding-right: 46px;
+    }  
+    .inr-products {
+        padding-top: 84px; padding-bottom: 76px;
+    }
+    .inr-dwn {
+        padding-top: 84px; padding-bottom: 74px;
+    }
+    .inr-crr {
+        padding-top: 90px; padding-bottom: 74px;
+    }
+    .inr-contact .map{
+        margin-top: 38px;
+    }
+    .crFrm ul li input, .crFrm ul li select{
+        height: 62px;
+    }
+    .crFrm ul li {
+        padding-right: 34px; margin-bottom: 28px;
+    }
+    .crFrm ul li input[type="file"] {
+        padding: 14px 22px;
+    }  
+    .crFrm {
+        padding-top: 90px; padding-bottom: 74px;
+    } 
+    .about {
+        padding-top: 98px; padding-bottom: 70px;
+    }
+    .products {
+        padding-top: 103px; padding-bottom: 103px;
+    }
+    .chrMsg .msgBx .lft {
+        padding-right: 30px; padding-top: 10px;
+    }
+    .services .bvSrv ul li a span{
+        font-size: 24px; line-height: 38px;
+    }
+    .banner .bnrCnt .bnrTt .htl {
+        font-size: 48px;
+        line-height: 48px;
+    }
+    .banner .bnrCnt .bnrTt .sd {
+        font-size: 38px;
+        line-height: 48px;
+    }
+    .banner .bnrCnt .rdBn{
+        margin-top: 21px;
+    }
+    header .lftMn .menuD{
+        float: right;
+    }
+    header .lftMn .scli{
+        margin-left: 0px; margin-right: 20px;
+    }
+    footer .ftFst .rgt .frFt{
+        padding: 82px 48px;
+    }
+    .serv_inr .ctrDvn .cnts .ttl{
+        font-size: 26px; line-height: 32px; margin-bottom: 12px;
+    }
+}
+@media screen and (max-width:1100px){
+    .banner .bnrCnt .bnrTt {
+        font-size: 70px; line-height: 80px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 28px; margin-top: 5px;
+    }
+    .banner .bnrCnt {
+        
+    }
+    .about .rgt h1, .services .ttSc h2, .projects .ttPdt h2, .products .ttpdt h3, .hire .cntSc h3, .inr-banner .ttL h1 {
+        font-size: 40px; line-height: 42px;
+    }
+    .about .rgt .abtSbt {
+        font-size: 20px; line-height: 24px; margin-top: 2px;
+    }
+    .about .rgt{
+        padding-right: 0px;
+    }
+    .about {
+        padding-top: 90px; padding-bottom: 44px;
+    }
+    .services .bvSrv ul li a span {
+        font-size: 22px; line-height: 36px;
+    }
+    .projects .ttPdt {
+        right: 46px;
+        top: -78px;
+    }
+    .services{
+        padding-bottom: 166px;
+    }
+    .projects .prjFl .rgt {
+        padding: 28px 30px 10px 34px;
+    }
+    .products {
+        padding-top: 78px;
+    }
+    footer .ftFst .frst {
+        width: 50%; margin-bottom: 25px; padding-top: 58px;
+    }
+    footer .ftFst .scnd {
+        width: 50%; margin-bottom: 25px;
+    }
+    footer .ftFst .thrd{
+        width: 50%;
+    }
+    footer .ftFst .frth{
+        width: 50%;
+    }
+    footer .ftFst .frst .logoBtn a{
+        width: 214px;
+    }
+    footer .ftFst .frst .logoBtn {
+        margin-top: 50px;
+    }
+    .inr-services .bxSv .lft span {
+        font-size: 20px; line-height: 30px;
+    }
+    .inr-services .bxSv {
+        height: 414px;
+    }
+    .chrMsg .msgBx {
+        padding: 38px 46px;
+    }
+    .msVsn .msBx{
+        padding: 38px 46px;
+    }
+    .msVsn .vsnBx{
+        padding: 38px 46px;
+    }
+    .chrMsg {
+        padding-top: 50px;
+    }
+    .inr-projects {
+        padding-bottom: 70px;
+    }
+    header .rgtMn .srcSc {
+        width: 52%;
+    }  
+    footer .ftFst .rgt .frFt {
+        padding: 62px 48px;
+    }
+    footer .ftFst .rgt .frFt .ttl {
+        font-size: 40px;
+        line-height: 50px;
+    }
+    footer .ftFst .rgt .frFt .ttl::after{
+        right: -150px;  width: 138px;
+    }
+    footer .ftFst .lft a{
+        height: 654px;
+    }
+    .serv_inr .ctrDvn{
+        padding: 42px 38px;
+    }
+}
+@media screen and (max-width:1023px){
+    .banner .bnrCnt .rdBn {
+        margin-top: 34px;
+    }
+    .about .lft {
+        width: 100%;
+    }
+    .about .lft::after{
+        display: none;
+    }
+    .about .lft::before{
+        display: none;
+    }
+    .about .rgt{
+        width: 100%; padding-left: 0px; padding-top: 36px;
+    }
+    .services {
+        padding-top: 80px;
+    }
+    .projects .prjFl .lft {
+        width: 100%;
+    }
+    .projects .prjFl .rgt{
+        width: 100%;
+    }
+    .projects .owl-nav button {
+        top: 40%;
+    }
+    .hire{
+        position: relative;
+    }
+    .hire::after{
+       content: ''; position: absolute; width: 100%; height: 100%; background-color: rgba(255, 255, 255, 0.5); top: 0px; left: 0px;
+    }
+    .hire .cntSc {
+        width: 100%; position: relative; z-index: 11;
+    }
+    .hire .cntSc .btn a {
+        padding: 10px 62px 10px 30px; font-size: 17px;
+    }
+    .about_inr .lft .abtSbt {
+        font-size: 20px; line-height: 24px;
+    }
+    .about_inr .lft {
+        width: 100%; padding-right: 0px;
+    }
+    .about_inr .rgt {
+        width: 100%;
+    }
+    .inr-services ul li {
+        width: 100%; padding-right: 0px;
+    }
+    .inr-services .bxSv {
+        height: 242px;
+    }
+    .serv_inr .lft{
+        width: 100%; padding-right: 0px;
+    }
+    .serv_inr .rgt{
+        width: 100%;
+    }
+    .inr-projects ul li .pjtNm span {
+        font-size: 20px; line-height: 26px;
+    }
+    .inr-dwn ul li .bxs .lft {
+        background-size: 26px; height: 60px;
+    }
+    .inr-dwn ul li .bxs .rgt {
+        padding: 6px 18px; height: 60px;
+    }
+    .inr-dwn ul li .bxs .rgt a {
+        font-size: 17px; line-height: 50px;
+    }
+    .inr-dwn ul li{
+        margin-bottom: 26px;
+    }
+    .crFrm ul li label {
+        font-size: 16px; line-height: 28px;
+    }
+    .crFrm ul {
+        padding-top: 22px;
+    }
+    .inr-contact .cntBx {
+        padding: 30px 34px;
+    }
+    .inr-contact .cntBx h2 {
+        font-size: 30px; line-height: 36px;
+    }
+    .inr-contact .cntBx .txt {
+        font-size: 22px; line-height: 26px;
+    }
+    .inr-contact .cntFrm button {
+        width: 180px; height: 58px;
+    }
+    .crFrm ul li button{
+        width: 180px; height: 58px;
+    }
+    .services .ttSc {
+        width: 100%;
+    }
+    .chrMsg .msgBx .lft {
+        padding-right: 20px;
+        padding-top: 7px;
+    }
+    .banner .bnrCnt .bnrTt .htl {
+        font-size: 52px;
+        line-height: 60px;
+    }
+    .banner .bnrCnt .bnrTt .sd {
+        font-size: 38px;
+        line-height: 42px;
+    }
+    .banner .bnrCnt {
+    }
+    footer .ftFst .rgt{
+        padding-right: 0px;
+    }
+    header .logo a{
+        max-width: 200px; display: inline-block;
+    }
+    .serv_inr .ctrDvn{
+        margin-top: 36px;
+    }
+    .serv_inr .ctrDvn .cnts{
+        padding-left: 22px;
+    }
+    .serv_inr .ctrDvn .infS .cnts{
+        padding-right: 22px;
+    }
+}
+@media screen and (max-width:940px){
+    .banner .bnrCnt .bnrTt {
+        font-size: 62px; line-height: 74px;
+    }   
+    header .rgtMn {
+        width: 36%;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 24px; margin-top: 2px;
+    }
+    .services .bvSrv ul li {
+        width: 50%; border: none; padding: 1px;
+    }
+    .msVsn .tt h3 {
+        font-size: 28px; line-height: 38px; margin-bottom: 20px;
+    }
+    .chrMsg .msgBx {
+        padding: 32px 35px; overflow: hidden;
+    }
+    .msVsn .msBx{
+        padding: 32px 35px; overflow: hidden;
+    }
+    .msVsn .vsnBx{
+        padding: 32px 35px; overflow: hidden;
+    }
+    .chrMsg .msgBx .ttSc h2 {
+        font-size: 28px; line-height: 38px; margin-bottom: 20px;
+    }
+    .inr-projects ul li {
+        width: 100%; padding-right: 0px;
+    }
+    .inr-projects ul li img{
+        width: 100%;
+    }
+    .inr-dwn ul li {
+        width: 100%; padding-right: 0px;
+    }
+    .inr-crr ul li{
+        width: 100%; padding-right: 0px;
+    }
+    .banner .bnrCnt .bnrTt .htl {
+        font-size: 40px;
+        line-height: 48px;
+    }
+    .banner .bnrCnt .bnrTt .sd {
+        font-size: 32px;
+        line-height: 38px;
+    }
+    .banner .bnrCnt .rdBn {
+        margin-top: 20px;
+    }
+    footer .ftFst .rgt .frFt .ttl::after {
+        right: -123px;
+        width: 108px;
+    }
+    footer .ftFst .rgt .frFt input {
+        height: 52px;
+    }
+}
+@media screen and (max-width:840px){
+    header .rgtMn .srcSc {
+        width: 68%;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 54px; line-height: 68px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 22px;margin-top: 1px;
+    }
+    .about .rgt h1, .services .ttSc h2, .projects .ttPdt h2, .products .ttpdt h3, .hire .cntSc h3, .inr-banner .ttL h1 {
+        font-size: 36px; line-height: 38px;
+    }
+    .about_inr {
+        padding-top: 70px; padding-bottom: 8px;
+    }
+    .chrMsg {
+        padding-top: 30px;
+    }
+    .msVsn {
+        padding-bottom: 74px;
+    }
+    .hire {
+        padding-top: 52px; padding-bottom: 46px;
+    }
+    .hire .cntSc p{
+        margin-bottom: 0px;
+    }
+    .inr-services {
+        padding-top: 76px;
+    }
+    .inr-services .bvSrv {
+        padding-top: 6px;
+    }
+    .inr-services .bxSv {
+        height: 282px;
+    }
+    .inr-services {
+        padding-bottom: 50px;
+    }
+    .serv_inr {
+        padding-top: 70px;padding-bottom: 52px;
+    }
+    .inr-products ul {
+        padding-top: 10px;
+    }
+    .inr-contact .cntBx {
+        width: 100%;
+    }
+    .inr-contact .cntBx h2::after{
+        right: -600px; width: 580px;
+    }
+    .inr-contact .cntFrm{
+        width: 100%; padding-left: 0px; padding-top: 35px;
+    }
+    .inr-banner {
+        padding-top: 156px; padding-bottom: 28px;
+    }
+    footer .ftFst .rgt .frFt .ttl {
+        font-size: 32px;
+        line-height: 44px;
+    }
+    footer .ftFst .rgt .frFt .ttl{
+        margin-bottom: 29px;
+    }
+    footer .ftFst .rgt .frFt button{
+        height: 47px;
+    }
+    footer .ftFst .lft a {
+        height: 605px;
+    }
+    .serv_inr .ctrDvn .imSc{
+        width: 100%;
+    }
+    .serv_inr .ctrDvn .cnts{
+        padding-left: 0px; padding-top: 25px; width: 100%;
+    }
+    .serv_inr .ctrDvn .infS .cnts{
+        padding-right: 0px;
+    }
+}
+@media screen and (max-width:767px){
+    .banner .bnrCnt .bnrTt {
+        font-size: 44px; line-height: 54px;
+    }
+    .banner .bnrCnt {
+        
+    }
+    .banner .owl-dots {
+        bottom: 22px;
+    }
+    .about {
+        padding-top: 68px; padding-bottom: 24px;
+    }
+    .services .ttSc p{
+        margin-bottom: 14px;
+    }
+    .inr-services {
+        padding-top: 66px;
+    }
+    .inr-services p{
+        margin-bottom: 20px;
+    }
+    .inr-services .bxSv {
+        height: 304px;
+    }
+    .inr-projects {
+        padding-top: 66px;
+    }
+    .inr-projects ul {
+        padding-top: 15px;
+    }
+    .inr-projects ul li{
+        margin-bottom: 30px;
+    }
+    .inr-products {
+        padding-top: 66px; padding-bottom: 50px;
+    }
+    .inr-products ul li {
+        width: 50%;
+    }
+    .inr-dwn {
+        padding-top: 66px; padding-bottom: 56px;
+    }
+    .inr-crr {
+        padding-top: 66px; padding-bottom: 55px;
+    }
+    .inr-crr ul li {
+        margin-bottom: 28px;
+    }
+    .inr-contact {
+        padding-top: 67px; padding-bottom: 66px;
+    }
+    header .rgtMn .srcSc {
+        width: 84%;
+    }
+    .crFrm {
+        padding-top: 66px; padding-bottom: 58px;
+    }
+    .chrMsg .msgBx .lft {
+        padding-bottom: 30px;
+        padding-top: 0px;
+        width: 100%;
+    }
+    .chrMsg .msgBx .lft img{
+        max-width: 170px;
+    }
+    .chrMsg .msgBx .rgt{
+        width: 100%;
+    }
+    .inr-projects .category-filter.pb-5 button{
+        font-size: 16px;
+    }
+    .banner .bnrCnt {
+        
+    }
+    footer .ftFst .lft {
+        width: 100%;
+    }
+    footer .ftFst .lft a {
+        height: 334px;
+    }
+    footer .ftFst .rgt{
+        width: 100%;
+    }
+    footer .scndFt .fnv ul li a{
+        margin: 7px 6px;
+    }
+}
+@media screen and (max-width:640px){
+    header .rgtMn {
+        width: 35%;
+    }
+    header .lftMn {
+        width: 35%;
+    }
+    header .rgtMn {
+        padding-top: 4px;
+    }
+    header .rgtMn .srcSc {
+        width: 88%;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 38px;line-height: 46px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 18px; margin-top: 0px;
+    }
+    .banner .bnrCnt {
+       
+    }
+    .services .ttSc h2 {
+        padding-left: 115px;
+    }
+    .services .ttSc h2::after {
+        width: 106px;
+    }
+    .about .rgt h1::after {
+        right: -118px; width: 108px;
+    }
+    .projects .ttPdt h2 {
+        padding-left: 118px;
+    }
+    .projects .ttPdt h2::after {
+        width: 108px;
+    }
+    .services {
+        padding-bottom: 138px;
+    }
+    .projects .ttPdt {
+        right: 30px; top: -58px;
+    }
+    .about .rgt h1, .services .ttSc h2, .projects .ttPdt h2, .products .ttpdt h3, .hire .cntSc h3, .inr-banner .ttL h1 {
+        font-size: 30px;line-height: 34px;
+    }
+    .projects .prjFl .rgt span {
+        font-size: 22px;line-height: 26px;
+    }
+    .projects .prjFl .rgt {
+        padding: 24px 24px 10px 24px;
+    }
+    .products .ttpdt h3 {
+        padding-left: 118px;
+    }
+    .products .ttpdt h3::after {
+        width: 108px;
+    }
+    .hire .cntSc .ttBx {
+        width: 100%;
+    }
+    .hire .cntSc .btn {
+        width: 100%;
+    }
+    .hire .cntSc .btn a{
+        float: left;
+    }
+    .hire .cntSc .btn a {
+        padding: 6px 59px 6px 24px;
+    }
+    footer .ftFst .frst {
+        width: 100%; padding-top: 0px; margin-bottom: 24px;
+    }
+    footer .ftFst .scnd{
+        width: 100%; margin-bottom: 24px;
+    }
+    footer .ftFst .thrd{
+        width: 100%; margin-bottom: 34px;
+    }
+    footer .ftFst .frth{
+        width: 100%;
+    }
+    footer .ftFst .scnd .scld {
+        margin-top: 32px;
+    }
+    .inr-banner .ttL h1::after{
+        right: -236px; width: 226px;
+    }
+    .inr-services .bxSv {
+        height: 412px;
+    }
+    .inr-services .bxSv .rgt {
+        padding: 16px 22px;
+    }
+    .crFrm ul li {
+        width: 100%; padding-right: 0px;
+    }
+    .inr-projects .category-filter.pb-5 button{
+        padding: 10px 14px;
+    }
+    .msVsn .cprP a {
+        font-size: 15px;
+    }
+    .msVsn .cprP a span img {
+        width: 22px;
+    }
+    .msVsn .cprP a{
+        line-height: 55px;
+    }
+    .about_inr .lft .prjTtl{
+        font-size: 32px; line-height: 38px;
+    }
+    .banner .bnrCnt .bnrTt .htl {
+        font-size: 32px;
+        line-height: 38px;
+    }
+    .banner .bnrCnt .bnrTt .sd {
+        font-size: 28px;
+        line-height: 32px;
+    }
+    .banner .owl-dots button.owl-dot {
+        margin: 0 7px;
+    }
+    footer .ftFst .rgt .frFt {
+        padding: 42px 30px;
+    }
+    footer .scndFt{
+        padding: 32px 0px;
+    }
+    footer .scndFt .fnv ul li a{
+        font-size: 13px;
+        padding: 1px 3px;
+    }
+    header .logo a {
+        max-width: 162px;
+    }
+    header .lftMn{
+        padding-top: 15px;
+    }
+}
+@media screen and (max-width:480px){
+    header .lftMn{
+        float: right;
+    }
+    header .rgtMn {
+        width: 100%; padding-top: 20px;
+        .srcSc{
+            width: 100%;
+        }
+    }
+    footer .scndFt .fnv ul li{
+        float: inherit; display: inline-block;
+    }
+    footer .scndFt .fnv ul li{
+        border: none;
+    }
+    a.menu-link{
+        float: right;
+    }
+    .banner .bnrCnt .bnrTt .htl {
+        font-size: 28px;
+        line-height: 32px;
+    }
+    .banner .bnrCnt .bnrTt .sd {
+        font-size: 22px;
+        line-height: 22px;
+    }
+    header {
+        padding-top: 12px;
+    }
+    .banner .bnrCnt .rdBn img{
+        width: 38px;
+    }
+    .banner .owl-dots button.owl-dot {
+        margin: 0 8px;
+    }
+    .services .bvSrv ul li {
+        width: 100%;
+    }
+    .products{
+        padding-bottom: 62px;
+    }
+    .about .rgt h1, .services .ttSc h2, .projects .ttPdt h2, .products .ttpdt h3, .hire .cntSc h3, .inr-banner .ttL h1 {
+        font-size: 26px; line-height: 30px;
+    }
+    .projects .owl-nav{
+        display: none;
+    }
+    footer .ftScd .lft{
+        width: 100%; text-align: center;
+    }
+    footer .ftScd .rgt{
+        width: 100%; text-align: center;
+    }
+    footer .ftScd .lft p{
+        margin-bottom: 12px;
+    }
+    .projects .ttPdt h2 {
+        padding-left: 62px;
+    }
+    .services .ttSc h2{
+        padding-left: 62px;
+    }
+    .products .ttpdt h3{
+        padding-left: 62px;
+    }
+    .products .ttpdt h3::after{
+        width: 52px;
+    }
+    .services .ttSc h2::after{
+        width: 52px;
+    }
+    .projects .ttPdt h2::after {
+        width: 52px;
+    }
+    .about .rgt h1::after {
+        right: -62px; width: 52px;
+    }
+    .about .rgt h1::after {
+        right: -78px; width: 67px;
+    }
+    .banner .bnrCnt .rdBn {
+        margin-top: 48px;
+    }
+    .services {
+        padding-top: 56px;
+    }
+    .chrMsg .msgBx {
+        padding: 22px 25px;
+    }
+    .msVsn .msBx{
+        padding: 22px 25px;
+    }
+    .msVsn .vsnBx{
+        padding: 22px 25px;
+    }
+    .chrMsg .msgBx .ttSc h2 {
+        font-size: 24px; line-height: 32px; margin-bottom: 14px;
+    }
+    .chrMsg .msgBx .chRnm {
+        font-size: 16px; line-height: 24px;
+    }
+    .chrMsg .msgBx .chRnm span {
+        font-size: 14px;
+    }
+    .msVsn span{
+        font-size: 18px; display: inline-block; line-height: 22px;
+    }
+    .inr-banner{
+        overflow: hidden;
+    }
+    .inr-banner .ttL h1::after {
+        right: -113px; width: 103px;
+    }
+    .inr-services .bxSv .lft {
+        width: 100%; height: 180px;
+    }
+    .inr-services .bxSv {
+        height: auto;
+    }
+    .inr-services .bxSv .rgt {
+        width: 100%;
+    }
+    .inr-products ul li {
+        width: 100%; padding-right: 0px;
+    }
+    .inr-dwn ul li .bxs .rgt a{
+        line-height: 20px;
+    }
+    .inr-dwn ul li .bxs .rgt {
+        padding: 9px 18px;
+    }
+    .inr-crr ul li .bxs .lft {
+        width: 100%; font-size: 18px; line-height: 22px;
+    }
+    .inr-crr ul li .bxs .rgt {
+        width: 100%; padding-top: 12px;
+    }
+    .inr-crr ul li .bxs .rgt a{
+        float: left;
+    }
+    .crFrm ul li{
+        margin-bottom: 18px;
+    }
+    .inr-contact .cntBx {
+        padding: 22px 22px;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 32px; line-height: 38px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        left: 0px;
+    }
+    .inr-projects .category-filter.pb-5 button{
+        width: 100%; margin-bottom: 2px;
+    }
+    .banner .bnrCnt .rdBn {
+        margin-top: 14px;
+    }
+    header .lftMn {
+        width: 45%;
+    }
+    header .lftMn .scli{
+        margin-right: 15px;
+    }
+    header .logo a {
+        max-width: 148px;
+    }
+    header .lftMn {
+        padding-top: 13px;
+    }
+    .serv_inr .ctrDvn {
+        padding: 30px 25px;
+    }
+    .banner .bnrCnt .bnrTt .htl{
+        text-shadow: none;
+    }
+    .banner .bnrCnt .bnrTt .sd{
+        text-shadow: none;
+    }
+    .item.it-02 .bnrCnt .bnrTt{
+        padding-top:106px !important;
+    }
+    .item.it-06 .bnrCnt .bnrTt{
+        padding-top:106px !important;
+    }
+    .banner .bnrCnt {
+        min-height: 336px;
+    }
+}
+@media screen and (max-width:360px){
+    header .logo {
+        width: 44%;
+    }
+    header .lftMn {
+        width: 48%;
+    }
+    .wid {
+        padding: 0px 10px;
+    }
+    header .lftMn .scli{
+        margin-right: 8px;
+    }
+    header .lftMn {
+        padding-top: 7px;
+    }
+    header{
+        padding-bottom: 14px;
+    }
+    header .rgtMn {
+        padding-top: 12px;
+    }
+    .banner .bnrCnt .bnrTt {
+        font-size: 28px; line-height: 30px;
+    }
+    .banner .bnrCnt .bnrTt .bnrSb {
+        font-size: 15px; line-height: 22px;
+    }
+    .banner .bnrCnt .rdBn img {
+        width: 30px;
+    }
+    .banner .owl-dots button.owl-dot {
+        width: 7px; height: 7px;
+    }
+    .banner .owl-dots {
+        bottom: 6px;
+    }
+    .banner .bnrCnt .rdBn {
+        margin-top: 35px;
+    }
+    .banner .bnrCnt {
+       
+    }
+    .about {
+        padding-top: 40px; padding-bottom: 16px;
+    }
+    .about .rgt .abtCnt p {
+        font-size: 16px; line-height: 24px;
+    }
+    .about .rgt .abtSbt{
+        padding-right: 0px;
+    }
+    .about .rgt .abtSbt {
+        font-size: 18px; line-height: 21px;
+    }
+    .about .rgt .abtCnt a {
+        margin-top: 0px; padding: 3px 50px 3px 20px; font-size: 14px;background-position: 87% 50%;
+    }
+    .services .ttSc p {
+        font-size: 16px; line-height: 24px;
+    }
+    .projects .prjFl .rgt p {
+        font-size: 16px; line-height: 24px;
+    }  
+    section.products .owl-nav{
+        display: none;
+    }
+    .products #pdt-carousel {
+        padding-top: 26px;
+    }
+    .hire .cntSc p {
+        font-size: 16px; line-height: 24px;
+    }
+    .hire .cntSc .btn a{
+        padding: 4px 44px 4px 19px; font-size: 15px;background-size: 20px;
+    }
+    footer .ftFst .frst .dnbtn a{
+        padding: 4px 50px 4px 20px; background-size: 11px;
+    }
+    footer .ftFst .frst .logoBtn {
+        margin-top: 36px;
+    }
+    footer .ftFst .frst{
+        margin-bottom: 40px;
+    }
+    footer .ftFst .ftr .tt {
+        font-size: 17px; margin-bottom: 25px;
+    }
+    footer .ftFst .scnd .ads ul li{
+        margin-bottom: 12px;
+    }
+    footer .ftFst .scnd .scld span {
+        font-size: 17px;
+    }
+    footer .ftFst .scnd .scld ul li {
+        margin-right: 14px;
+    }
+    footer .ftFst .thrd ul li {
+        margin-bottom: 6px;
+    }
+    footer .ftScd .lft p{
+        font-size: 14px; margin-bottom: 8px;
+    }
+    footer .ftScd .rgt span{
+        font-size: 14px;
+    }
+    .inr-banner .ttL .stt{
+        font-size: 14px; line-height: 22px;
+    }
+    .inr-banner .ttL .stt a {
+        font-size: 14px; line-height: 22px;
+    } 
+    .about_inr {
+        padding-top: 50px;
+    }
+    .about_inr .lft .abtSbt {
+        font-size: 18px; line-height: 22px; padding-right: 0px;
+    }
+    .about_inr .lft .abtCnt {
+        padding-top: 16px;padding-right: 0px;
+    }
+    .about_inr p {
+        font-size: 16px; line-height: 24px;
+    }
+    .chrMsg .msgBx, .msVsn .msBx, .msVsn .vsnBx {
+        padding: 16px 18px;
+    }
+    .chrMsg .msgBx p {
+        font-size: 16px; line-height: 24px;
+    }
+    .msVsn p {
+        font-size: 16px; line-height: 24px;
+    }
+    .msVsn span {
+        font-size: 17px; line-height: 20px;
+    }
+    .msVsn .tt h3 {
+        font-size: 24px; line-height: 32px; margin-bottom: 15px;
+    }
+    .chrMsg .msgBx .ttSc h2 {
+        font-size: 22px; line-height: 28px;
+    }
+    .inr-services p {
+        font-size: 16px; line-height: 24px;
+    }
+    .serv_inr p {
+        font-size: 16px; line-height: 24px;
+    }
+    .serv_inr {
+        padding-top: 48px; padding-bottom: 30px;
+    }
+    .inr-projects p {
+        font-size: 16px; line-height: 24px;
+    }
+    .inr-projects ul li .pjtNm {
+        padding: 10px 12px;
+    }
+    .inr-products {
+        padding-top: 46px; padding-bottom: 36px;
+    }
+    .inr-products p {
+        font-size: 16px; line-height: 24px;
+    }
+    .about_inr .lft .abtCnt ul li{
+        font-size: 16px; line-height: 24px;
+    }
+    .inr-dwn {
+        padding-top: 50px; padding-bottom: 40px;
+    }
+    .inr-dwn ul li .bxs .rgt a {
+        font-size: 15px;line-height: 18px;
+    }
+    .inr-dwn ul li .bxs .rgt{
+        height: 54px;
+    }
+    .inr-dwn ul li .bxs .lft{
+        height: 54px;background-size: 20px;
+    }
+    .inr-dwn ul li .bxs .rgt {
+        padding: 9px 10px;
+    }
+    .inr-dwn p {
+        font-size: 16px; line-height: 24px;
+    }
+    .inr-crr p {
+        font-size: 16px; line-height: 24px;
+    }
+    .inr-crr ul li .bxs .ttB {
+        padding: 10px 12px;
+    }
+    .inr-crr ul li .bxs .lft {
+        font-size: 17px; line-height: 18px;
+    }
+    .inr-crr ul li .bxs .rgt a {
+        font-size: 14px; line-height: 21px; padding: 3px 29px;
+    }
+    .inr-crr ul li .bxs .cnt{
+        padding: 10px 12px; font-size: 16px; line-height: 24px;
+    }
+    .inr-crr {
+        padding-top: 52px; padding-bottom: 38px;
+    }
+    .crFrm p {
+        font-size: 16px; line-height: 24px;
+    }
+    .crFrm ul li input, .crFrm ul li select {
+        height: 48px;
+    }
+    .crFrm ul li input[type="file"] {
+        padding: 8px 13px;
+    }
+    .crFrm ul li button {
+        width: 170px; height: 46px;
+    }
+    .inr-contact .cntBx h2 {
+        font-size: 26px; line-height: 30px;
+    }
+    .inr-contact .cntBx {
+        padding: 18px 16px;
+    }
+    .inr-contact .cntBx .txt {
+        font-size: 20px; line-height: 22px;
+    }
+    .inr-contact .cntBx ul li span {
+        font-size: 18px; line-height: 26px;
+    }   
+    .inr-contact .cntBx ul li p {
+        font-size: 16px; line-height: 24px;
+    } 
+    .inr-contact .cntBx ul li p small {
+        font-size: 16px; line-height: 24px;
+    }
+    .inr-contact .cntBx ul li p a {
+        font-size: 16px; line-height: 24px;
+    }
+    .inr-contact .cntFrm input, .inr-contact .cntFrm select{
+        height: 54px; padding: 2px 14px;
+    }
+    .inr-contact .cntFrm button {
+        width: 172px; height: 48px;
+    }
+    .inr-contact .map iframe {
+        height: 266px;
+    }
+    .inr-contact .map{
+        height: auto;
+    }
+    .inr-contact .cntFrm textarea{
+        padding: 9px 12px; height: 104px;
+    }
+    .msVsn .cprP a span{
+        padding: 9px; margin-right: 7px;
+    }
+    .msVsn .cprP a {
+        line-height: 40px;padding-right: 20px;
+    }
+    footer .ftFst .rgt .frFt .ttl::after {
+        right: -98px;
+        width: 82px;
+    }
+}
